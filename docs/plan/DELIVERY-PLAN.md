@@ -21,3 +21,6 @@ Not yet defined. The repo holds only `CLAUDE.md` (the shared rules). By its name
 ## Unfinished
 1. Decide the purpose: for example a company website, a document and policy library, or an index of the other Hydr8 repos (hydr8-africa-annual-performance-plan, unified-applications-, and so on). Check: one sentence of purpose in README.md. Waiting on Ntsakisi.
 2. Once decided, write the build items here, each with an acceptance check.
+
+## Demo wave 2026-12-02
+Not deployed and no database: the repo still has no defined purpose and is public, so there is nothing to show without inventing company facts. The company website already runs as Vercel project `hydr8-africa-web` (repo Business). Owner decision needed: keep this repo as a notes index, archive it, or give it a purpose (then a static page can be built with library `ui/markdown-docs-site-script`).
